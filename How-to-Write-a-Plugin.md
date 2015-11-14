@@ -51,6 +51,12 @@ If you want to load a module from Powder Player's installed modules, then you sh
 
 It should be noted, that you can use the entire [JavaScript API of Powder Player](https://github.com/jaruba/PowderPlayer/wiki/JavaScript-API) by simply prepending `window.` to any of them.
 
+#### Node Modules
+
+Plugins can have their own `package.json` and their own node modules, this works like any other node.js scenario, simply `npm install` to the plugin folder and use `require([node-module-name])`.
+
+In addition to this, you can also require node modules that are available in Powder Plugin (as mentioned above too) with `require(helper.nodePath+'some-module-name')`
+
 #### Plugin specific API
 
 ```
