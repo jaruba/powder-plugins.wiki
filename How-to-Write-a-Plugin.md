@@ -3,7 +3,9 @@
 First thing's first, let's make the testing ground for your new plugin. Plugins are installed in the `appdata` folder of each OS, so:
 
 Windows - `%LOCALAPPDATA%/powder-player/plugins/`
+
 OSX - `~/Library/Application Support/powder-player/plugins/`
+
 Linux - `~/.config/powder-player/plugins/`
 
 Powder Player will scan this folder for plugins on start-up, so for this testing scenario, you will need to create a plugin folder, name it `my-cool-plugin` in the plugins folder of your OS (mentioned above), if this new folder has a `index.js` file inside it, it will be loaded by Powder on start-up and act like any other installed plugin.
